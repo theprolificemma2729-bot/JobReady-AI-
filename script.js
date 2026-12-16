@@ -9,9 +9,10 @@ document.querySelectorAll(".copy-btn").forEach((button) => {
       await navigator.clipboard.writeText(code);
       button.textContent = "Copied!";
     } catch {
-      button.textContent = "Select code";
+      // The merchant code remains visible so customers can select it manually.
+      button.textContent = "Select code above";
     }
-    window.setTimeout(() => { button.textContent = "Copy code"; }, 1800);
+    window.setTimeout(() => { button.textContent = "Copy code"; }, 2200);
   });
 });
 
@@ -27,6 +28,7 @@ document.getElementById("order-form").addEventListener("submit", (event) => {
   const body = encodeURIComponent(
     `Hello JobReady AI,\n\nI am requesting the JobReady AI Toolkit.\n\nName: ${name}\nDelivery email: ${email}\nPayment network: ${network}\nTransaction reference: ${reference}\nAmount: UGX 10,000\n\nPlease verify my payment and email the toolkit if confirmed.`
   );
-  document.getElementById("form-note").textContent = "Your email app should open with the order details. Please send the message to complete your request.";
+  document.getElementById("form-note").textContent = "Opening your email app with the order details. If it does not open, email megabucks2027@gmail.com and include your name, delivery email, payment network and transaction ID.";
+  document.querySelector("#order-form .submit-btn").textContent = "Opening email app…";
   window.location.href = `mailto:${ORDER_EMAIL}?subject=${subject}&body=${body}`;
 });
