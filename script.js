@@ -11,3 +11,24 @@ document.getElementById("order-form").addEventListener("submit", function (event
   );
   window.location.href = `mailto:megabucks2027@gmail.com?subject=${subject}&body=${body}`;
 });
+
+
+// Copy the selected merchant code to the customer's clipboard.
+document.querySelectorAll(".copy-button").forEach(function (button) {
+  button.addEventListener("click", async function () {
+    const target = document.getElementById(button.dataset.copyTarget);
+    const code = target ? target.textContent.trim() : "";
+    if (!code || code.startsWith("ADD-")) {
+      button.textContent = "Add merchant code first";
+      setTimeout(() => { button.textContent = "Copy code"; }, 2200);
+      return;
+    }
+    try {
+      await navigator.clipboard.writeText(code);
+      button.textContent = "Copied!";
+    } catch (error) {
+      button.textContent = "Copy unavailable";
+    }
+    setTimeout(() => { button.textContent = "Copy code"; }, 2200);
+  });
+});

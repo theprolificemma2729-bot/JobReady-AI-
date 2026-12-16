@@ -29,79 +29,25 @@ input, select { width: 100%; padding: 12px; border: 1px solid #cbd3e1; border-ra
 form .button { width: 100%; margin-top: 18px; }
 footer { text-align: center; padding: 28px 6%; background: #172033; color: #fff; font-size: .9rem; }
 footer a { color: #c9d7ff; }
-@media (max-width: 640px) { .features, .payment-grid { grid-template-columns: 1fr; } .hero { padding-top: 58px; } .content-section, .price-panel { padding: 42px 6%; } 
-/* JOBREADY AI PAYMENT SECTION */
+@media (max-width: 640px) { .features, .payment-grid { grid-template-columns: 1fr; } .hero { padding-top: 58px; } .content-section, .price-panel { padding: 42px 6%; } }
 
-.payment-section {
-  padding: 35px 20px;
-  margin: 30px auto;
-  max-width: 900px;
-  background: #ffffff;
-  border-radius: 18px;
-  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
-}
 
-.payment-section h2 {
-  text-align: center;
-  font-size: 28px;
-  color: #172554;
-  margin-bottom: 12px;
-}
-
-.payment-section > p {
-  text-align: center;
-  line-height: 1.7;
-  color: #555;
-}
-
-.payment-method {
-  padding: 22px;
-  margin: 20px 0;
-  border-radius: 14px;
-  transition: transform 0.2s ease;
-}
-
-.payment-method:hover {
-  transform: translateY(-3px);
-}
-
-.payment-method:first-of-type {
-  background: #fff4c2;
-  border-left: 6px solid #ffcc00;
-}
-
-.payment-method:last-of-type {
-  background: #fff0f0;
-  border-left: 6px solid #e32636;
-}
-
-.payment-method h3 {
-  font-size: 20px;
-  margin-top: 0;
-  color: #172554;
-}
-
-.payment-method ol {
-  padding-left: 22px;
-  line-height: 1.9;
-  color: #333;
-}
-
-.payment-section strong {
-  font-weight: 700;
-}
-
-@media (max-width: 600px) {
-  .payment-section {
-    padding: 22px 15px;
-    margin: 18px 10px;
-  }
-
-  .payment-section h2 {
-    font-size: 23px;
-  }
-
-  .payment-method {
-    padding: 17px;
-  }
-}
+/* Payment cards and merchant-code copy buttons */
+.payment-grid { align-items: stretch; }
+.payment-card { padding: 22px; border-radius: 14px; border: 1px solid transparent; box-shadow: 0 5px 16px rgba(23,32,51,.06); }
+.payment-mtn { background: #fff8dc; border-color: #f1d36b; }
+.payment-airtel { background: #fff0f1; border-color: #f0b7bd; }
+.payment-card-heading { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.payment-card-heading h3 { margin: 0; color: var(--ink); }
+.network-mark { display: inline-flex; align-items: center; justify-content: center; min-width: 58px; min-height: 34px; padding: 5px 10px; border-radius: 8px; font-weight: 900; color: #172033; background: #ffcc00; }
+.payment-airtel .network-mark { color: #fff; background: #e32636; }
+.dial-code { margin: 18px 0 8px; color: var(--ink) !important; }
+.dial-code strong { font-size: 1.35rem; letter-spacing: .03em; }
+.payment-card ol { padding-left: 22px; color: #424b5b; line-height: 1.75; }
+.merchant-copy-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px; margin-top: 16px; border: 1px dashed rgba(23,32,51,.28); border-radius: 9px; background: rgba(255,255,255,.8); }
+.merchant-code { min-width: 0; overflow-wrap: anywhere; font-weight: 800; color: var(--ink); }
+.copy-button { flex: 0 0 auto; border: 0; border-radius: 7px; padding: 10px 13px; background: #172033; color: white; font: inherit; font-size: .85rem; font-weight: 700; cursor: pointer; }
+.copy-button:hover { opacity: .88; }
+.copy-button:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+.payment-followup { padding: 13px 15px; border-radius: 9px; background: #fff; color: var(--muted); }
+@media (max-width: 420px) { .merchant-copy-row { align-items: flex-start; flex-direction: column; } .copy-button { width: 100%; } }

@@ -38,54 +38,35 @@
       <p class="price">UGX 10,000</p>
       <p>Pay using either MTN MoMo or Airtel Money. Use the merchant details supplied by the seller and include your email when placing the order.</p>
       <div class="payment-grid">
-        <div><h3>MTN MoMo</h3><p>Merchant code: <strong>85148949</strong></p></div>
-        <div><h3>Airtel Money</h3><p>Merchant code: <strong>7350714</strong></p></div>
+        <div class="payment-card payment-mtn">
+          <div class="payment-card-heading"><span class="network-mark">MTN</span><h3>MTN Mobile Money</h3></div>
+          <p class="dial-code">Dial <strong>*165*3#</strong></p>
+          <ol>
+            <li>Choose the merchant payment option.</li>
+            <li>Enter the JobReady AI MTN merchant code below.</li>
+            <li>Enter <strong>UGX 10,000</strong> and confirm the displayed business name before approving.</li>
+          </ol>
+          <div class="merchant-copy-row">
+            <span class="merchant-code" id="mtn-code">85148949</span>
+            <button class="copy-button" type="button" data-copy-target="mtn-code">Copy code</button>
+          </div>
+        </div>
+        <div class="payment-card payment-airtel">
+          <div class="payment-card-heading"><span class="network-mark">Airtel</span><h3>Airtel Money</h3></div>
+          <p class="dial-code">Dial <strong>*185*9#</strong></p>
+          <ol>
+            <li>Choose the merchant payment option.</li>
+            <li>Enter the JobReady AI Airtel merchant code below.</li>
+            <li>Enter <strong>UGX 10,000</strong> and confirm the displayed business name before approving.</li>
+          </ol>
+          <div class="merchant-copy-row">
+            <span class="merchant-code" id="airtel-code">7350714</span>
+            <button class="copy-button" type="button" data-copy-target="airtel-code">Copy code</button>
+          </div>
+        </div>
       </div>
-
+      <p class="payment-followup">After paying, keep your transaction ID and complete the order form below. Your PDF will be emailed after payment is confirmed.</p>
       
-<section id="payment" class="payment-section">
-  <h2>How to Pay</h2>
-  <p>Get your JobReady AI Toolkit for
-    <strong>UGX 10,000</strong>.
-  </p>
-
-  <div class="payment-method">
-    <h3>MTN Mobile Money</h3>
-    <ol>
-      <li>Dial <strong>*165*3#</strong>.</li>
-      <li>Select Option 1: Merchant Code.</li>
-      <li>Enter our MTN merchant code:
-        <strong>85148949</strong>.
-      </li>
-      <li>Enter UGX 10,000.</li>
-      <li>Confirm the business name and payment.</li>
-      <li>Save your transaction ID.</li>
-    </ol>
-  </div>
-
-  <div class="payment-method">
-    <h3>Airtel Money</h3>
-    <ol>
-      <li>Dial <strong>*185*9#</strong>.</li>
-      <li>Enter our Airtel merchant code:
-        <strong>7350714</strong>.
-      </li>
-      <li>Enter UGX 10,000 and the payment reference
-        if requested.
-      </li>
-      <li>Confirm the payment details.</li>
-      <li>Save your transaction ID.</li>
-    </ol>
-  </div>
-
-  <p>
-    After payment, complete the order form below.
-    Your toolkit will be emailed after payment
-    has been confirmed.
-  </p>
-</section>
-
-
       <form id="order-form">
         <h3>Request your toolkit</h3>
         <label for="customer-name">Your name</label>
