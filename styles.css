@@ -30,3 +30,78 @@ form .button { width: 100%; margin-top: 18px; }
 footer { text-align: center; padding: 28px 6%; background: #172033; color: #fff; font-size: .9rem; }
 footer a { color: #c9d7ff; }
 @media (max-width: 640px) { .features, .payment-grid { grid-template-columns: 1fr; } .hero { padding-top: 58px; } .content-section, .price-panel { padding: 42px 6%; } }
+/* JOBREADY AI PAYMENT SECTION */
+
+.payment-section {
+  padding: 35px 20px;
+  margin: 30px auto;
+  max-width: 900px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.payment-section h2 {
+  text-align: center;
+  font-size: 28px;
+  color: #172554;
+  margin-bottom: 12px;
+}
+
+.payment-section > p {
+  text-align: center;
+  line-height: 1.7;
+  color: #555;
+}
+
+.payment-method {
+  padding: 22px;
+  margin: 20px 0;
+  border-radius: 14px;
+  transition: transform 0.2s ease;
+}
+
+.payment-method:hover {
+  transform: translateY(-3px);
+}
+
+.payment-method:first-of-type {
+  background: #fff4c2;
+  border-left: 6px solid #ffcc00;
+}
+
+.payment-method:last-of-type {
+  background: #fff0f0;
+  border-left: 6px solid #e32636;
+}
+
+.payment-method h3 {
+  font-size: 20px;
+  margin-top: 0;
+  color: #172554;
+}
+
+.payment-method ol {
+  padding-left: 22px;
+  line-height: 1.9;
+  color: #333;
+}
+
+.payment-section strong {
+  font-weight: 700;
+}
+
+@media (max-width: 600px) {
+  .payment-section {
+    padding: 22px 15px;
+    margin: 18px 10px;
+  }
+
+  .payment-section h2 {
+    font-size: 23px;
+  }
+
+  .payment-method {
+    padding: 17px;
+  }
+}
